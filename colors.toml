@@ -1,0 +1,34 @@
+mode = "light"
+
+accent = "#9c4f3d"
+selection = "#d8bfa1"
+muted = "#756458"
+
+background = "#f1e5d0"
+dark_background = "#e4d4bd"
+darker_background = "#d3bfa5"
+lighter_background = "#f8edda"
+
+foreground = "#3b3028"
+dark_foreground = "#756458"
+light_foreground = "#57483e"
+bright_foreground = "#241c18"
+
+red = "#a83246"
+yellow = "#765300"
+orange = "#a9461e"
+green = "#3d6b2f"
+cyan = "#006b69"
+blue = "#315f9d"
+magenta = "#80428c"
+brown = "#75452f"
+
+bright_red = "#bf2446"
+bright_yellow = "#825600"
+bright_green = "#2e7320"
+bright_cyan = "#007073"
+bright_blue = "#1f67b5"
+bright_magenta = "#943da0"
+
+# Terracotta, cobalt, and foxglove on sun-warmed parchment.
+hyprland_active_border = "#9c4f3d #315f9d #80428c 45deg"
